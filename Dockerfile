@@ -1,5 +1,5 @@
 # Build stage: install dev dependencies and bundle the frontend
-FROM node:25-alpine AS build
+FROM node:26-alpine AS build
 
 WORKDIR /app
 
@@ -15,7 +15,7 @@ COPY build.js chart.js ./
 RUN node build.js
 
 # Runtime stage: no node_modules or npm cache, only what the server reads
-FROM node:25-alpine
+FROM node:26-alpine
 
 ENV NODE_ENV=production
 
