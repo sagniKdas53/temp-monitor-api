@@ -16,7 +16,7 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "esbuild": "^0.28.2"
   }
 }
